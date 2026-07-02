@@ -1,0 +1,23 @@
+ 
+# --- LLM / Inferencia ---
+groq>=0.11.0
+python-dotenv>=1.0.0
+ 
+# --- Base de datos vectorial ---
+chromadb>=0.5.0
+ 
+# --- Embeddings y Reranker (BGE-M3 + bge-reranker-base) ---
+sentence-transformers>=3.0.0
+torch>=2.1.0
+transformers>=4.40.0
+ 
+# --- Conexión a CELLAR (SPARQL) y EUR-Lex ---
+SPARQLWrapper>=2.0.0
+requests>=2.31.0
+ 
+# --- Parsing XML (FMX4) ---
+lxml>=5.1.0
+ 
+# --- Logging y progreso ---
+loguru>=0.7.2
+
